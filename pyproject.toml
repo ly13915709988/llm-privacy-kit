@@ -4,10 +4,15 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "llm-privacy-kit"
-version = "0.1.0"
+version = "0.1.1"
 description = "Privacy-protected LLM call chain: local-first + privy + judgeguard integrated"
 readme = "README.md"
 requires-python = ">=3.9"
+dependencies = [
+  "localfirst-privacy>=0.1.1",
+  "privy-shield>=0.1.1",
+  "judgeguard>=0.1.1",
+]
 license = "MIT"
 authors = [{ name = "ly13915709988", email = "ly13915709988@users.noreply.github.com" }]
 keywords = ["privacy", "llm", "local-first", "sharding", "judge", "pipeline"]
