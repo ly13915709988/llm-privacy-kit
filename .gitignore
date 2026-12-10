@@ -6,3 +6,8 @@ build/
 batch.json
 result.json
 .venv/
+
+# vendored upstream packages (provided via PyPI deps)
+privy/
+judgeguard/
+localfirst/
